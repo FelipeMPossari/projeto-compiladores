@@ -1,0 +1,18 @@
+func fsum(full va, full vb) {
+  return va + vb.
+}
+
+full vcont <- 0; text vmsg <- "ok".
+switch vlag <- on.
+
+repeat (vcont < 3 and vlag == on) {
+  vcont <- vcont + 1.
+}
+
+in case (not (vcont < 3)) {
+  vmsg <- "done".
+} else {
+  vmsg <- "working".
+}
+
+text vbad <- "string sem fim

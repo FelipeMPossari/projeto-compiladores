@@ -1,0 +1,10 @@
+# Arquivos de build
+build/
+
+# Arquivos gerados pelo Flex e Bison
+src/lexer.c
+src/parser.c
+src/tokens.h
+
+# Arquivos de objeto C
+*.o

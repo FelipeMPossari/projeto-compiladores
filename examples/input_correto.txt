@@ -1,0 +1,34 @@
+// Arquivo: examples/input_correto.txt
+
+// Declarações de variáveis
+full vcontador.
+full vsoma.
+switch vteste.
+
+// Atribuições
+vcontador <- 10.
+vsoma <- 0.
+vteste <- on.
+
+// Teste de repetição 'during'
+during (vcontador > 0 and vteste == on) {
+    vsoma <- vsoma + vcontador.
+    vcontador <- vcontador - 1.
+}
+
+// Teste de seleção 'in case'
+in case (vsoma > 50) {
+    vsoma <- 100.
+} else {
+    vsoma <- 0.
+}
+
+// Teste de repetição 'repeat'
+full vi.
+repeat (vi <- 0; vi < 5; vi <- vi + 1) {
+    // Apenas um bloco de teste
+}
+
+// Expressão complexa
+full vresultado.
+vresultado <- (2 xx 3) + (100 / (5 x 2)). // Deve ser 8 + 10 = 18
